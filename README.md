@@ -1,0 +1,1 @@
+Event Management System, A college mini project developed using React.js, CSS, Node.js, Express.js, MongoDB. Features: View upcoming events, event details, student registration, store registration details, manage events. Project: Event Management System Mini Project.
